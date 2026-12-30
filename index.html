@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <a>
+                <div class="navbar_el" id="logo"></div>
+            </a>
+            <a>
+                <div class="navbar_el" id="delivary">
+                    <div class="delivary" id="icon">
+                        <img src="/Resources/Location_Symbol.png">
+                    </div>
+                    <div class="delivary" id="text">
+                        <div class="delivary_text" id="delivary_text_upper">
+                            <p>Deliver to</p>
+                        </div>
+                        <div class="delivary_text" id="delivary_text_lower">
+                            <p>Sri Lanka</p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </a>
+            <div  id="search_bar">
+                <select id="search_bar_selecter">
+                    <option>All</option>
+                </select>
+                <input type="text" placeholder="Search Amazon" class="search_box" id="search_box_input_box">
+                <div class="search_bar" id="search_icon">
+                    <img src="/Resources/Search_Symbol.png">
+                </div>
+            </div>
+            <a class="navbar_el" id="language_box">
+                <div id="language">
+                    <div class="language" id="language_icon">
+                        <img src="/Resources/US_logo.jpg" height="16.2px">    
+                    </div>
+                    <div class="language" id="language_text">
+                        <p>EN</p>
+                    </div>
+                    <div id="language_dropdown_icon">
+                        <p><i class="fa-solid fa-caret-down"></i></p>
+                    </div>
+                </div>
+            </a>
+            <!-- <div class="navbar_el" id="language"></div> -->
+            <a class="navbar_el" id="profile_box">
+                <div id="sign_in">
+                    <p>Hello, sign in</p>
+                </div>
+                <div id="account_and_lists">
+                    <div id="account_and_lists_text">
+                        <p>Account & Lists</p>
+                    </div>
+                    <div id="account_and_lists_dropwown_icon">
+                        <p><i class="fa-solid fa-caret-down"></i></p>
+                    </div>
+                </div>
+            </a>
+            <a class="navbar_el" id="return_and_order_box">
+                <div id="return_and_order_box_upper_text">
+                    <p>Returns</p>
+                </div>
+                <div id="return_and_order_box_lower_text">
+                    <p>& Orders</p>
+                </div>
+            </a>
+            <a class="navbar_el" id="cart_box">
+                <div id="cart_image">
+                    <p>0</p>
+                    <img src="/Resources/Cart_Symbol.png"  height="26px" width="38px">
+                </div>
+                <div id="cart_text">
+                    Cart
+                </div>
+            </a>
+            
+            
+            
+            
+        </div>
+        <div id="navbar_base"></div>
+        <div class="panel">
+            <div id="panel_item">
+                <a class="panel_item" id="all">
+                    <i class="fa-sharp fa-solid fa-bars"></i>
+                    <p>All</p>
+                </a>
+                <div class="panel_item" id="prograssive_content">
+                    <a class="prograssive_content" id="todays_Deals">Today's Deals</a>
+                    <a class="prograssive_content" id="customer_service">Customer Service</a>
+                    <a class="prograssive_content" id="registry">Registry</a>
+                    <a class="prograssive_content" id="gift_cards">Gift Cards</a>
+                    <a class="prograssive_content" id="sell">Sell</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="content" id="shop_books">
+        <div id="hero_section_nav_buttons">
+            <a class="hero_section_nav_buttons" id="previous">
+                <img src="/Resources/left_arrow.png" alt="left_navigation_button" height="52">
+            </a>
+            <a class="hero_section_nav_buttons" id="next">
+                <img src="/Resources/right_arrow.png" alt="right_navigation_button" height="52">
+            </a>
+        </div>
+        <div class="hero_section" id="shop_books_bottom"></div>
+    </div>
+    <div class="content" id="shopping_items">
+    </div>
+    <div class="content" id="item_stage">
+        <div class="item_sections" id="shopping_categories">
+            <div class="shopping_categories_box" id="shopping_categories_box1">
+                <div class="shopping_categories_box_content" id="shopping_categories_box1_content">
+                    <h2 class="one_line_caption">Get your game on</h2>
+                    <a class="shopping_categories_box_content_img" id="shopping_categories_box1_content_img">
+                        <img src="/Resources/box1.jpg" >
+                    </a>
+                    <a class="shopping_categories_box_content_more" id="shopping_categories_box1_content_more" href="#">
+                        Shop Gaming
+                    </a>
+                </div>
+            </div>
+            <div class="shopping_categories_box" id="shopping_categories_box2">
+                <div class="shopping_categories_box_content" id="shopping_categories_box2_content">
+                    <h2 class="one_line_caption">Gaming accessories</h2>
+                    <div class="shopping_categories_box_content_img" id="shopping_categories_box2_content_img">
+                        <div class="box_content_img_upper_section" id="box2_content_img_upper_section">
+                            <div class="box_content_img_sections" id="box2_content_img_section_1">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_1_a">
+                                    <img src="/Resources/box2_1.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Headset</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box_content_img_sections" id="box2_content_img_section_2">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_2_a">
+                                    <img src="/Resources/box2_2.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Keyboards</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="box_content_img_upper_section" id="box2_content_img_lower_section">
+                            <div class="box_content_img_sections" id="box2_content_img_section_3">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_3_a">
+                                    <img src="/Resources/box2_3.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Computer mice</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box_content_img_sections" id="box2_content_img_section_4">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_4_a">
+                                    <img src="/Resources/box2_4.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Chairs</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="shopping_categories_box_content_more" id="shopping_categories_box2_content_more" href="#">
+                        See more
+                    </a>
+                </div>
+            </div>
+            <div class="shopping_categories_box" id="shopping_categories_box3">
+                <div class="shopping_categories_box_content" id="shopping_categories_box3_content">
+                    <h2 class="two_line_caption">Shop for your home essentials</h2>
+                    <div class="shopping_categories_box_content_img" id="shopping_categories_box2_content_img">
+                        <div class="box_content_img_upper_section" id="box2_content_img_upper_section">
+                            <div class="box_content_img_sections" id="box2_content_img_section_1">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_1_a">
+                                    <img src="/Resources/box3_1.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Cleaning Tools</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box_content_img_sections" id="box2_content_img_section_2">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_2_a">
+                                    <img src="/Resources/box3_2.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Home Storage</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="box_content_img_upper_section" id="box2_content_img_lower_section">
+                            <div class="box_content_img_sections" id="box2_content_img_section_3">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_3_a">
+                                    <img src="/Resources/box3_3.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Home Decor</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box_content_img_sections" id="box2_content_img_section_4">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_4_a">
+                                    <img src="/Resources/box3_4.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Bedding</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="shopping_categories_box_content_more" id="shopping_categories_box3_content_more" href="#">
+                        Discover more in Home
+                    </a>
+                </div>
+            </div>
+            <div class="shopping_categories_box" id="shopping_categories_box4">
+                <div class="shopping_categories_box_content" id="shopping_categories_box4_content">
+                    <h2 class="one_line_caption">Shop deals in Fashion</h2>
+                    <div class="shopping_categories_box_content_img" id="shopping_categories_box2_content_img">
+                        <div class="box_content_img_upper_section" id="box2_content_img_upper_section">
+                            <div class="box_content_img_sections" id="box2_content_img_section_1">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_1_a">
+                                    <img src="/Resources/box4_1.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Jeans under $50</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box_content_img_sections" id="box2_content_img_section_2">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_2_a">
+                                    <img src="/Resources/box4_2.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Tops under $25</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="box_content_img_upper_section" id="box2_content_img_lower_section">
+                            <div class="box_content_img_sections" id="box2_content_img_section_3">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_3_a">
+                                    <img src="/Resources/box4_3.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Dresses under $30</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box_content_img_sections" id="box2_content_img_section_4">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_4_a">
+                                    <img src="/Resources/box4_4.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Shoes under $50</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="shopping_categories_box_content_more" id="shopping_categories_box4_content_more" href="#">
+                        See all deals
+                    </a>
+                </div>
+            </div>
+            <div class="shopping_categories_box" id="shopping_categories_box5">
+                <div class="shopping_categories_box_content" id="shopping_categories_box5_content">
+                    <h2 class="two_line_caption">Top categories in Kitchen appliances</h2>
+                    <div class="shopping_categories_box_content_img" id="shopping_categories_box5_content_img">
+                        <div class="box_content_img_upper_section" id="box5_content_img_upper_section">
+                            <div class="box5_content_img_sections" id="box5_content_img_section_1">
+                                <a class="box5_content_img_sections_a" id="box5_content_img_section_1_a">
+                                    <img src="/Resources/box5_1.jpg">
+                                    <div class="box_content_img_sections_caption" id="box5_content_img_sections_caption_1">
+                                        <span>Cooker</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="box_content_img_upper_section" id="box5_content_img_lower_section">
+                            <div class="box5_content_img_sections" id="box5_content_img_section_2">
+                                <a class="box5_content_img_sections_a" id="box5_content_img_section_2_a">
+                                    <img src="/Resources/box5_2.jpg">
+                                    <div class="box_content_img_sections_caption" id="box5_content_img_sections_caption_2">
+                                        <span>Coffee</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box5_content_img_sections" id="box5_content_img_section_3">
+                                <a class="box5_content_img_sections_a" id="box5_content_img_section_3_a">
+                                    <img src="/Resources/box5_3.jpg">
+                                    <div class="box_content_img_sections_caption" id="box5_content_img_sections_caption_3">
+                                        <span>Pots and P...</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box5_content_img_sections" id="box5_content_img_section_4">
+                                <a class="box5_content_img_sections_a" id="box5_content_img_section_4_a">
+                                    <img src="/Resources/box5_4.jpg">
+                                    <div class="box_content_img_sections_caption" id="box5_content_img_sections_caption_4">
+                                        <span>Kettles</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="shopping_categories_box_content_more" id="shopping_categories_box5_content_more" href="#">
+                        Explore all products in Kitchen
+                    </a>
+                </div>
+            </div>
+            <div class="shopping_categories_box" id="shopping_categories_box6">
+                <div class="shopping_categories_box_content" id="shopping_categories_box6_content">
+                    <h2 class="two_line_caption">New home arrivals under $50</h2>
+                    <div class="shopping_categories_box_content_img" id="shopping_categories_box2_content_img">
+                        <div class="box_content_img_upper_section" id="box2_content_img_upper_section">
+                            <div class="box_content_img_sections" id="box2_content_img_section_1">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_1_a">
+                                    <img src="/Resources/box6_1.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Kitchen & Dining</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box_content_img_sections" id="box2_content_img_section_2">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_2_a">
+                                    <img src="/Resources/box6_2.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Home improvements</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="box_content_img_upper_section" id="box2_content_img_lower_section">
+                            <div class="box_content_img_sections" id="box2_content_img_section_3">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_3_a">
+                                    <img src="/Resources/box6_3.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Décor</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box_content_img_sections" id="box2_content_img_section_4">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_4_a">
+                                    <img src="/Resources/box6_4.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Bedding & bath</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="shopping_categories_box_content_more" id="shopping_categories_box6_content_more" href="#">
+                        Shop the latest from Home
+                    </a>
+                </div>
+            </div>
+            <div class="shopping_categories_box" id="shopping_categories_box7">
+                <div class="shopping_categories_box_content" id="shopping_categories_box7_content">
+                    <h2 class="one_line_caption">Refresh your space</h2>
+                    <div class="shopping_categories_box_content_img" id="shopping_categories_box2_content_img">
+                        <div class="box_content_img_upper_section" id="box2_content_img_upper_section">
+                            <div class="box_content_img_sections" id="box2_content_img_section_1">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_1_a">
+                                    <img src="/Resources/box7_1.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Dining</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box_content_img_sections" id="box2_content_img_section_2">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_2_a">
+                                    <img src="/Resources/box7_2.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Home</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="box_content_img_upper_section" id="box2_content_img_lower_section">
+                            <div class="box_content_img_sections" id="box2_content_img_section_3">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_3_a">
+                                    <img src="/Resources/box7_3.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Kitchen</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="box_content_img_sections" id="box2_content_img_section_4">
+                                <a class="box_content_img_sections_a" id="box2_content_img_section_4_a">
+                                    <img src="/Resources/box7_4.jpg">
+                                    <div class="box_content_img_sections_caption">
+                                        <span>Health and Beauty</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="shopping_categories_box_content_more" id="shopping_categories_box7_content_more" href="#">
+                        See more
+                    </a>
+                </div>
+            </div>
+            <div class="shopping_categories_box" id="shopping_categories_box8">
+                <div class="shopping_categories_box_content" id="shopping_categories_box8_content">
+                    <h2 class="one_line_caption">Toys under $25</h2>
+                    <a class="shopping_categories_box_content_img" id="shopping_categories_box8_content_img">
+                        <img src="/Resources/box8.jpg">
+                    </a>
+                    <a class="shopping_categories_box_content_more" id="shopping_categories_box8_content_more" href="#">
+                        Shop now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div id="back_to_top">
+            <p>Back to top</p>
+        </div>
+        <div id="footer2">
+            <div class="footer2_coloms" id="footer2_coloms_1">
+                <div class="footer2_coloms_head">Get to Know Us</div>
+                <ul>
+                    <li><a>Careers</a></li>
+                    <li><a>Blog</a></li>
+                    <li><a>About Amazon</a></li>
+                    <li><a>Investor Relations</a></li>
+                    <li><a>Amazon Devices</a></li>
+                    <li><a>Amazon Science</a></li>
+                </ul>
+            </div>
+            <div class="footer2_coloms" id="footer2_coloms_2">
+                <div class="footer2_coloms_head">Make Money with Us</div>
+                <ul>
+                    <li><a>Sell Products on Amazon</a></li>
+                    <li><a>Sell on Amazon Business</a></li>
+                    <li><a>Sell apps on Amazon</a></li>
+                    <li><a>Become an Affiliate</a></li>
+                    <li><a>Advertise Your Products</a></li>
+                    <li><a>Self-Publish with us</a></li>
+                    <li><a>Host an Amazon Hub</a></li>
+                    <li><a>See More Make Money with Us</a></li>
+                </ul>
+            </div>
+            <div class="footer2_coloms" id="footer2_coloms_3">
+                <div class="footer2_coloms_head">Amazon Payment Product</div>
+                <ul>
+                    <li><a>Amazon Business Card</a></li>
+                    <li><a>Shop with Points</a></li>
+                    <li><a>Reload Your Balance</a></li>
+                    <li><a>Amazon Currency Converter</a></li>
+                </ul>
+            </div>
+            <div class="footer2_coloms" id="footer2_coloms_4">
+                <div class="footer2_coloms_head">Let Us Help You</div>
+                <ul>
+                    <li><a>Amazon and Covid-19</a></li>
+                    <li><a>Your Account</a></li>
+                    <li><a>Your Orders</a></li>
+                    <li><a>Shipping Rates & Policies</a></li>
+                    <li><a>Returns & Replacement</a></li>
+                    <li><a>Manage Your Content and Devices</a></li>
+                    <li><a>Help</a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="footer_line"></div>
+        <div id="footer3">
+            <div id="footer_amazon_logo"></div>
+            <div id="footer3_buttons">
+                <a class="footer3_buttons" id="footer3_language_button">
+                    <img src="/Resources/language_icon.png">
+                    <span>English</span>
+                </a>
+                <a class="footer3_buttons" id="footer3_currency_button">
+                    <span id="footer3_currency_button_dollar_sign">$</span>
+                    <span>USD - U.S. Dollar</span>
+                </a>
+                <a class="footer3_buttons" id="footer3_country_button">
+                    <img src="/Resources/US_flag_s.png">
+                    <span>United Status</span>
+                </a>
+            </div>
+        </div>
+        <div id="footer4">
+            <div id="footer4_container">
+                <ul class="more_on_amazon" id="more_on_amazon_1st_row">
+                    <li>
+                        <a>
+                            <h5>Amazon Music</h5>
+                            <span>Stream millions
+                                of songs
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a>
+                            <h5>Amazon Ads</h5>
+                            <span>Reach customers
+                        wherever they
+                        spend their time
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a>
+                            <h5>6pm</h5>
+                            <span>Score deals
+                        on fashion brands
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a>
+                            <h5>AbeBooks</h5>
+                            <span>Books, art
+                        & collectibles
+                            </span>
+                        </a>
+                    </li>
+                    <li><a><h5>ACK</h5><span>Audiobook Publishing
+                        Made Easy</span></a></li>
+                    <li><a><h5>Sell on Amazon</h5><span>Start a Selling Account</span></a></li>
+                    <li><a><h5>Veeqo</h5><span>Shipping Software
+                        Inventory Management</span></a></li>
+                </ul>
+                <ul class="more_on_amazon" id="more_on_amazon_2nd_row">
+                    <li><a><h5>Amazon Business</h5><span>Everything For Your Business</span></a></li>
+                    <li><a><h5>AmazonGlobal</h5><span>Ship Orders
+                        Internationally</span></a></li>
+                    <li><a><h5>Amazon Web Services</h5><span>Scalable Cloud
+                        Computing Services</span></a></li>
+                    <li><a><h5>Audible</h5><span>Listen to Books & Original
+                        Audio Performances</span></a></li>
+                    <li><a><h5>Box Office Mojo</h5><span>Find Movie
+                        Box Office Data</span></a></li>
+                    <li><a><h5>Goodreads</h5><span>Book reviews
+                        & recommendations</span></a></li>
+                    <li><a><h5>IMDb</h5><span>Movies, TV
+                        & Celebrities</span></a></li>
+                </ul>
+                <ul class="more_on_amazon" id="more_on_amazon_3rd_row">
+                    <li><a><h5>IMDbPro</h5><span>Get Info Entertainment
+                        Professionals Need</span></a></li>
+                    <li><a><h5>Kindle Direct Publishing</h5><span>Indie Digital & Print Publishing
+                        Made Easy</span></a></li>
+                    <li><a><h5>Prime Video Direct</h5><span>Video Distribution
+                        Made Easy</span></a></li>
+                    <li><a><h5>Shopbop</h5><span>Designer
+                        Fashion Brands</span></a></li>
+                    <li><a><h5>Woot!</h5><span>Deals and
+                        Shenanigans</span></a></li>
+                    <li><a><h5>Zappos</h5><span>Shoes &
+                        Clothing</span></a></li>
+                    <li><a><h5>Ring</h5><span>Smart Home
+                        Security Systems</span></a></li>
+                </ul>
+                <ul class="more_on_amazon" id="more_on_amazon_4th_row">
+                    <li><a></a></li>
+                    <li><a><h5>eero WiFi</h5><span>Stream 4K Video
+                        in Every Room</span></a></li>
+                    <li><a><h5>Blink</h5><span>Smart Security
+                        for Every Home</span></a></li>
+                    <li><a><h5>Neighbors App</h5><span>Real-Time Crime
+                        & Safety Alerts</span></a></li>
+                    <li><a><h5>Amazon Subscription Boxes</h5><span>Top subscription boxes - right to your door</span></a></li>
+                    <li><a><h5>PillPack</h5><span>Pharmacy Simplified</span></a></li>
+                    <li><a></a></li>
+                </ul>
+        </div>
+        </div>
+        <div id="footer5">
+            <ul>
+                <li><a>Conditions of Use</a></li>
+                <li><a>Privacy Notice</a></li>
+                <li><a>Consumer Health Data Privacy Disclosure</a></li>
+                <li><a>Your Ads Privacy Choices</a></li>
+                <li id="footer5_ccpa_icon_li">
+                    <span id="footer5_ccpa_icon"><img src="/Resources/ccpa_icon.png"></span>
+                </li>
+            </ul>
+            <span>
+                © 1996-2025, Amazon.com, Inc. or its affiliates
+            </span>
+        </div>
+    </footer>
+</body>
+</html>
